@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal valid input,1,1,PASS,Executed by test_validation.py
+T02,Missing input_a,REJECT_MISSING_INPUT,REJECT_MISSING_INPUT,PASS,Executed by test_validation.py
+T03,Invalid reset value 2,REJECT_INVALID_INPUT,REJECT_INVALID_INPUT,PASS,Executed by test_validation.py
